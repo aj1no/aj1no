@@ -2,6 +2,9 @@
 
 *[Read in English](README.md)*
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rodolfo%20Takemoto-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rodolfo-takemoto-463386228/)
+[![GitHub](https://img.shields.io/badge/GitHub-aj1no-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/aj1no)
+
 Estudante de Ciência de Dados na **FATEC Jundiaí** com foco em **Engenharia de Dados**, **Aprendizado de Máquina (Machine Learning)**, **Processamento de Linguagem Natural (PLN)** e **Data Warehousing**. Projeto e desenvolvo pipelines de dados de ponta a ponta, arquiteturas Lakehouse, sistemas RAG e soluções aplicadas de ML/OCR com forte compromisso com arquitetura limpa, reprodutibilidade e qualidade de dados.
 
 ---
@@ -40,4 +43,4 @@ Estudante de Ciência de Dados na **FATEC Jundiaí** com foco em **Engenharia de
 
 ---
 
-*Todos os repositórios seguem o padrão bilíngue de documentação (`README.md` em inglês + `README.pt-br.md` em português). Confira meus repositórios abaixo ou conecte-se comigo pelo LinkedIn.*
+*Todos os repositórios seguem o padrão bilíngue de documentação (`README.md` em inglês + `README.pt-br.md` em português). Confira meus repositórios abaixo ou conecte-se comigo pelo [LinkedIn](https://www.linkedin.com/in/rodolfo-takemoto-463386228/).*
