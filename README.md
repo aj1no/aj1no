@@ -12,10 +12,35 @@ Data Science student at **FATEC Jundiaí** focusing on **Data Engineering**, **M
 ## Technical Stack
 
 - **Languages:** Python, SQL, R, JavaScript, HTML, CSS
-- **Data Engineering & Warehousing:** Databricks, Apache Spark (PySpark), Delta Lake, Unity Catalog, DuckDB, PostgreSQL, Dimensional Modeling (Star Schema, SCD Type 2), Medallion Architecture
-- **Machine Learning, Deep Learning & NLP:** scikit-learn, LightGBM, PyTorch, PyTorch Lightning, Hugging Face Transformers (`BERT`, `T5`/`PTT5`), FAISS, Sentence-Transformers, Kraken / PP-OCRv6, Tesseract, Google Cloud Vision, Gemini API
+- **Data Engineering, Cloud & Warehousing:** Databricks (Lakeflow, Unity Catalog, Delta Lake), Apache Spark (PySpark), Oracle Cloud Infrastructure (OCI), DuckDB, PostgreSQL, Dimensional Modeling (Star Schema, SCD Type 2), Medallion Architecture
+- **Machine Learning, Deep Learning & NLP:** scikit-learn, LightGBM, PyTorch, PyTorch Lightning, Hugging Face Transformers (`BERT`, `T5`/`PTT5`), FAISS, Oracle AI Vector Search, Sentence-Transformers, Kraken / PP-OCRv6, Tesseract, Google Cloud Vision, Gemini API
 - **Backend, APIs & Analytics:** FastAPI, Celery, Redis, Pandas, NumPy, Plotly, Matplotlib, Seaborn
 - **DevOps & Tools:** Docker, Docker Compose, Nginx, GitHub Actions (CI/CD), Pytest, Jupyter Notebook, RStudio
+
+---
+
+## Certifications & Accreditations
+
+### Oracle
+- **Oracle Cloud Infrastructure 2025 Certified Data Science Professional** *(Oct 2025)*
+- **Oracle AI Vector Search Certified Professional** *(Oct 2025)*
+- **Oracle Cloud Infrastructure 2025 Certified Generative AI Professional** *(Aug 2025)*
+- **Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate** *(Aug 2025)*
+
+### Databricks
+- **Academy Accreditation — Databricks Fundamentals** *(Oct 2026 · ID: `196446398`)*
+- **Academy Accreditation — Generative AI Fundamentals** *(Oct 2026 · ID: `196768019`)*
+- **Academy Accreditation — AI Agent Fundamentals** *(Oct 2026 · ID: `196769178`)*
+- **Knowledge Badge — DevOps Essentials for Data Engineering** *(Oct 2026 · ID: `196779677`)*
+- **Knowledge Badge — Build Data Pipelines with Lakeflow Spark Declarative Pipelines** *(Mar 2026 · ID: `178455519`)*
+- **Knowledge Badge — Deploy Workloads with Lakeflow Jobs** *(Mar 2026 · ID: `178462117`)*
+- **Knowledge Badge — Data Ingestion with Lakeflow Connect** *(Jan 2026 · ID: `173178122`)*
+
+### Additional Credentials
+- **Cisco** — Data Analytics Essentials *(Apr 2026)*
+- **Huawei** — Python Track: Basic, Intermediate & Advanced Modules — 96h *(Nov 2024)*
+
+*All verification links are available on [LinkedIn](https://www.linkedin.com/in/rodolfo-takemoto-463386228/details/certifications/).*
 
 ---
 
